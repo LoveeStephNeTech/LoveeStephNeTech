@@ -2,7 +2,7 @@
 
 ## Hi, I'm Janae! 👋
 
-I'm Cybersecurity student at Wayne County Community College District (WCCCD) and an aspiring cybersecurity professional, with a professional background in IT operations, data security, and technical support.
+I'm a Cybersecurity student at Wayne County Community College District (WCCCD) and an aspiring cybersecurity professional, with a professional background in IT operations, data security, and technical support.
 
 My experience includes secure data destruction, data sanitization, system monitoring, technical troubleshooting, and working with data security standards such as NIST 800-88 and ISO 9001.
 
